@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Vow",
+  "description": "An interactive 3D wedding engagement invitation with a customizable pop-up keepsake card, live typography, and high-resolution downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
